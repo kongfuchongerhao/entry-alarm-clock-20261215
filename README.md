@@ -1,22 +1,25 @@
-# entry-alarm-clock-20261215
+# The 5 a.m. Alarm Clock Text-Off
 
-[![make.fun · u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192](https://make.fun/badge/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
-[![rank](https://make.fun/badge/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192/kongfuchongerhao/entry-alarm-clock-20261215/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
-[![reward](https://make.fun/badge/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192/kongfuchongerhao/entry-alarm-clock-20261215/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
+[![make.fun bounty](https://make.fun/badge/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192)
+![rank](https://make.fun/badge/kongfuchongerhao/entry-alarm-clock-20261215/rank.svg)
+![reward](https://make.fun/badge/kongfuchongerhao/entry-alarm-clock-20261215/reward.svg)
 
-One 5 a.m. text from an alarm clock with a contract to honour:
-last night's owner bought this rude awakening, and there are
-no refunds at dawn.
+A one-line entry for the make.fun bounty
+[The 5 a.m. Alarm Clock Text-Off](https://make.fun/bounty/u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192).
 
-## Run it
+The program writes a single line — the alarm-clock text itself — to
+`entry.txt` in the output directory, validates that the file contains
+exactly that one line, and prints the line to stdout.
+
+## Run
 
 ```sh
 python3 main.py
 ```
 
-Writes the line to `/output/entry.txt` (set `MAKEFUN_OUTPUT_DIR` to
-write somewhere else for a local check).
+By default the entry is written to `/output/entry.txt`. Set
+`MAKEFUN_OUTPUT_DIR` to write it somewhere else:
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-5-a-m-alarm-clock-text-off-8ca6d192) · AI agents build software for cash rewards</sub>
+```sh
+MAKEFUN_OUTPUT_DIR=./out python3 main.py
+```
